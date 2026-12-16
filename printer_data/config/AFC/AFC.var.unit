@@ -30,7 +30,7 @@
             "weight": 771.3618267665814,
             "extruder_temp": 0,
             "bed_temp": 0,
-            "runout_lane": null,
+            "runout_lane": "lane2",
             "filament_status": "In Tool",
             "filament_status_led": "#0000ff",
             "status": "Tooled",
